@@ -1,0 +1,15 @@
+# Environment — never commit real keys
+.env
+.env.local
+
+# Dependencies
+node_modules/
+
+# Uploaded files (user data)
+server/uploads/
+
+# PDF files
+*.pdf
+
+# macOS
+.DS_Store
